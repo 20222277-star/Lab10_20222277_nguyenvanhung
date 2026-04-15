@@ -1,0 +1,5 @@
+Q1: 82.0
+Q3: 92.0
+IQR: 10.0
+Lower Bound: 67.0
+Upper Bound: 107.0
